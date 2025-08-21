@@ -1,0 +1,11 @@
+
+body {
+  font-family: sans-serif;
+  background-color: #eef;
+  padding: 2rem;
+  text-align: center;
+}
+form input {
+  padding: 0.5rem;
+  margin-right: 1rem;
+}

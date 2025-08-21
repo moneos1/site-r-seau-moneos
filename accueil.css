@@ -1,0 +1,13 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f8f8f8;
+  text-align: center;
+  padding: 2rem;
+}
+nav a {
+  margin: 1rem;
+  text-decoration: none;
+  color: #0070f3;
+  font-weight: bold;
+}
